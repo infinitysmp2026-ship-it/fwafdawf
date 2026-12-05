@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "superhero_abilities",
+  "version": "${version}",
+  "name": "Superhero Abilities",
+  "description": "Modular superhero ability framework. First ability: Super Sonic Punch.",
+  "authors": ["PIXY"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pixy.superhero.SuperheroMod"],
+    "client": ["com.pixy.superhero.client.SuperheroClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
